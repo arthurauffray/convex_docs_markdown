@@ -1,0 +1,250 @@
+# Convex API Documentation Structure
+
+This document describes the structure of the Convex documentation.
+
+## Hierarchy
+
+The documentation is organized by concepts and features.
+
+---
+
+## Full Structure
+
+- 📁 **agents** (15 docs)
+  - 📄 `agent-usage.mdx`
+  - 📄 `context.mdx`
+  - 📄 `debugging.mdx`
+  - 📄 `files.mdx`
+  - 📄 `getting-started.mdx`
+  - 📄 `human-agents.mdx`
+  - 📄 `messages.mdx`
+  - 📄 `playground.mdx`
+  - 📄 `rag.mdx`
+  - 📄 `rate-limiting.mdx`
+  - 📄 `streaming.mdx`
+  - 📄 `threads.mdx`
+  - 📄 `tools.mdx`
+  - 📄 `usage-tracking.mdx`
+  - 📄 `workflows.mdx`
+- 📁 **ai** (4 docs)
+  - 📄 `convex-mcp-server.mdx`
+  - 📄 `using-cursor.mdx`
+  - 📄 `using-github-copilot.mdx`
+  - 📄 `using-windsurf.mdx`
+- 📁 **auth** (14 docs)
+  - 📁 **advanced** (2 docs)
+    - 📄 `custom-auth.mdx`
+    - 📄 `custom-jwt.mdx`
+  - 📁 **authkit** (5 docs)
+    - 📄 `_auth_config_ts.mdx`
+    - 📄 `add-to-app.mdx`
+    - 📄 `auto-provision.mdx`
+    - 📄 `index.mdx`
+    - 📄 `troubleshooting.md`
+  - 📄 `_under_the_hood.mdx`
+  - 📄 `auth0.mdx`
+  - 📄 `clerk.mdx`
+  - 📄 `convex-auth.mdx`
+  - 📄 `database-auth.mdx`
+  - 📄 `debug.mdx`
+  - 📄 `functions-auth.mdx`
+- 📁 **cli** (3 docs)
+  - 📄 `background-agents.mdx`
+  - 📄 `deploy-key-types.mdx`
+  - 📄 `local-deployments-for-dev.mdx`
+- 📁 **client** (25 docs)
+  - 📁 **android** (1 docs)
+    - 📄 `data-types.md`
+  - 📁 **javascript** (3 docs)
+    - 📄 `bun.mdx`
+    - 📄 `node.mdx`
+    - 📄 `script-tag.mdx`
+  - 📁 **nextjs** (4 docs)
+    - 📁 **app-router** (2 docs)
+      - 📄 `index.mdx`
+      - 📄 `server-rendering.mdx`
+    - 📁 **pages-router** (2 docs)
+      - 📄 `index.mdx`
+      - 📄 `quickstart-nextjs-pages-router.mdx`
+  - 📁 **react** (2 docs)
+    - 📄 `optimistic-updates.mdx`
+    - 📄 `project-setup.md`
+  - 📁 **swift** (1 docs)
+    - 📄 `data-types.md`
+  - 📁 **tanstack** (3 docs)
+    - 📁 **tanstack-query** (1 docs)
+      - 📄 `index.mdx`
+    - 📁 **tanstack-start** (2 docs)
+      - 📄 `clerk.mdx`
+      - 📄 `index.mdx`
+  - 📁 **vue** (1 docs)
+    - 📄 `nuxt.md`
+  - 📄 `android.md`
+  - 📄 `javascript.mdx`
+  - 📄 `open-api.mdx`
+  - 📄 `python.md`
+  - 📄 `react-native.mdx`
+  - 📄 `react.mdx`
+  - 📄 `rust.md`
+  - 📄 `svelte.md`
+  - 📄 `swift.md`
+  - 📄 `vue.md`
+- 📁 **components** (3 docs)
+  - 📄 `authoring.mdx`
+  - 📄 `understanding.mdx`
+  - 📄 `using.mdx`
+- 📁 **dashboard** (12 docs)
+  - 📁 **deployments** (9 docs)
+    - 📄 `deployments.md` *(intro)*
+    - 📄 `data.md`
+    - 📄 `files.md`
+    - 📄 `functions.md`
+    - 📄 `health.mdx`
+    - 📄 `history.md`
+    - 📄 `logs.md`
+    - 📄 `schedules.md`
+    - 📄 `settings.md`
+  - 📁 **teams** (2 docs)
+    - 📄 `teams.mdx` *(intro)*
+    - 📄 `sso.md`
+  - 📄 `projects.mdx`
+- 📁 **database** (16 docs)
+  - 📁 **advanced** (3 docs)
+    - 📄 `occ.md`
+    - 📄 `schema-philosophy.md`
+    - 📄 `system-tables.mdx`
+  - 📁 **import-export** (3 docs)
+    - 📄 `import-export.mdx` *(intro)*
+    - 📄 `export.mdx`
+    - 📄 `import.mdx`
+  - 📁 **reading-data** (4 docs)
+    - 📄 `reading-data.mdx` *(intro)*
+    - 📁 **indexes** (2 docs)
+      - 📄 `indexes.md` *(intro)*
+      - 📄 `indexes-and-query-perf.md`
+    - 📄 `filters.mdx`
+  - 📄 `backup-restore.mdx`
+  - 📄 `document-ids.mdx`
+  - 📄 `pagination.mdx`
+  - 📄 `schemas.mdx`
+  - 📄 `types.md`
+  - 📄 `writing-data.mdx`
+- 📁 **file-storage** (5 docs)
+  - 📄 `delete-files.mdx`
+  - 📄 `file-metadata.mdx`
+  - 📄 `serve-files.mdx`
+  - 📄 `store-files.mdx`
+  - 📄 `upload-files.mdx`
+- 📁 **functions** (11 docs)
+  - 📁 **error-handling** (2 docs)
+    - 📄 `error-handling.mdx` *(intro)*
+    - 📄 `application-errors.mdx`
+  - 📄 `actions.mdx`
+  - 📄 `bundling.mdx`
+  - 📄 `debugging.mdx`
+  - 📄 `http-actions.mdx`
+  - 📄 `internal-functions.mdx`
+  - 📄 `mutation-functions.mdx`
+  - 📄 `query-functions.mdx`
+  - 📄 `runtimes.mdx`
+  - 📄 `validation.mdx`
+- 📁 **generated-api** (4 docs)
+  - 📄 `api.md`
+  - 📄 `data-model.md`
+  - 📄 `index.md`
+  - 📄 `server.md`
+- 📁 **http-api** (1 docs)
+  - 📄 `index.md`
+- 📁 **platform-apis** (2 docs)
+  - 📄 `embedded-dashboard.mdx`
+  - 📄 `oauth-applications.mdx`
+- 📁 **production** (19 docs)
+  - 📁 **hosting** (5 docs)
+    - 📄 `hosting.mdx` *(intro)*
+    - 📄 `custom.mdx`
+    - 📄 `netlify.mdx`
+    - 📄 `preview-deployments.mdx`
+    - 📄 `vercel.mdx`
+  - 📁 **integrations** (5 docs)
+    - 📄 `integrations.mdx` *(intro)*
+    - 📁 **log-streams** (2 docs)
+      - 📄 `log-streams.mdx` *(intro)*
+      - 📄 `legacy-event-schema.mdx`
+    - 📄 `exception-reporting.mdx`
+    - 📄 `streaming-import-export.md`
+  - 📁 **state** (2 docs)
+    - 📄 `state.mdx` *(intro)*
+    - 📄 `limits.mdx`
+  - 📄 `contact.md`
+  - 📄 `environment-variables.mdx`
+  - 📄 `multiple-repos.mdx`
+  - 📄 `networking.mdx`
+  - 📄 `pause-deployment.mdx`
+  - 📄 `project-configuration.mdx`
+  - 📄 `regions.mdx`
+- 📁 **quickstart** (15 docs)
+  - 📄 `android.mdx`
+  - 📄 `bun.mdx`
+  - 📄 `nextjs.mdx`
+  - 📄 `nodejs.mdx`
+  - 📄 `nuxt.mdx`
+  - 📄 `python.mdx`
+  - 📄 `react-native.mdx`
+  - 📄 `react.mdx`
+  - 📄 `remix.mdx`
+  - 📄 `rust.mdx`
+  - 📄 `script-tag.mdx`
+  - 📄 `svelte.mdx`
+  - 📄 `swift.mdx`
+  - 📄 `tanstack-start.mdx`
+  - 📄 `vue.mdx`
+- 📁 **scheduling** (2 docs)
+  - 📄 `cron-jobs.mdx`
+  - 📄 `scheduled-functions.mdx`
+- 📁 **search** (2 docs)
+  - 📄 `text-search.mdx`
+  - 📄 `vector-search.mdx`
+- 📁 **testing** (3 docs)
+  - 📄 `ci.mdx`
+  - 📄 `convex-backend.mdx`
+  - 📄 `convex-test.mdx`
+- 📁 **tutorial** (3 docs)
+  - 📄 `actions.mdx`
+  - 📄 `index.mdx`
+  - 📄 `scale.mdx`
+- 📁 **understanding** (6 docs)
+  - 📁 **best-practices** (3 docs)
+    - 📄 `best-practices.mdx` *(intro)*
+    - 📄 `other-recommendations.mdx`
+    - 📄 `typescript.mdx`
+  - 📄 `index.mdx`
+  - 📄 `workflow.mdx`
+  - 📄 `zen.mdx`
+- 📄 `_betaAdmonition.mdx`
+- 📄 `_betaContactUsAdmonition.mdx`
+- 📄 `_convexValues.mdx`
+- 📄 `_proFeatureUpsell.mdx`
+- 📄 `agents.mdx`
+- 📄 `ai.mdx`
+- 📄 `auth.mdx`
+- 📄 `chef.mdx`
+- 📄 `cli.md`
+- 📄 `components.mdx`
+- 📄 `dashboard.md`
+- 📄 `database.mdx`
+- 📄 `deployment-api.mdx`
+- 📄 `deployment-platform-api.mdx`
+- 📄 `error.mdx`
+- 📄 `eslint.mdx`
+- 📄 `file-storage.mdx`
+- 📄 `functions.mdx`
+- 📄 `home.mdx`
+- 📄 `management-api.mdx`
+- 📄 `platform-apis.mdx`
+- 📄 `production.mdx`
+- 📄 `quickstarts.mdx`
+- 📄 `realtime.mdx`
+- 📄 `scheduling.mdx`
+- 📄 `search.mdx`
+- 📄 `self-hosting.mdx`
+- 📄 `testing.mdx`
